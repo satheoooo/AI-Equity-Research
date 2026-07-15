@@ -1,0 +1,20 @@
+# Backend Dependencies — AI Equity Research API
+# Install dengan: pip install -r requirements.txt
+
+# ── Framework & Server ────────────────────────────────────────────────────────
+fastapi==0.115.6         # Web framework REST API
+uvicorn[standard]==0.32.1 # ASGI server (dengan websocket & reload support)
+
+# ── Konfigurasi & Environment ─────────────────────────────────────────────────
+python-dotenv==1.0.1     # Membaca file .env
+
+# ── Database (akan diaktifkan di Fase 1) ─────────────────────────────────────
+# asyncpg==0.29.0        # PostgreSQL async driver (untuk Supabase)
+# sqlalchemy==2.0.36     # ORM (opsional, jika tidak pakai raw SQL)
+
+# ── AI (akan diaktifkan di Fase 1) ───────────────────────────────────────────
+# anthropic==0.37.1      # Anthropic Claude API SDK
+
+# ── Data Processing (akan diaktifkan di Fase 1) ──────────────────────────────
+# pandas==2.2.3          # Analisis data & baca CSV
+# numpy==1.26.4          # Komputasi numerik
